@@ -1,0 +1,6 @@
+anthropic[vertex]
+claude-agent-sdk
+Flask
+python-dotenv
+langfuse
+opentelemetry-instrumentation-anthropic
